@@ -1,0 +1,12 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# AI Models
+models/
+
+# Local data and output
+uploads/
+*.mp4
+*.json

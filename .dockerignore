@@ -1,0 +1,21 @@
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local model files (can be large)
+models/
+
+# GUI files and test clients
+professional_gui.py
+server_gui.py
+test_api.py
+api.py
+test_video.py
+
+# Local data and output
+uploads/
+*.mp4
+*.json
